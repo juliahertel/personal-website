@@ -340,3 +340,8 @@ body{color:#ece8e1}
 .shotsd>summary::marker{color:#801010}
 .shotsd .shots{margin-top:.9rem}
 .ytwrap + .shotsd{margin-top:1.1rem}
+
+/* news photo */
+.newsimg{margin:1.2rem 0 .2rem}
+.newsimg img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #383a3c;background:#121315}
+.newsimg figcaption{font:400 .8rem/1.4 var(--sans);color:var(--muted);margin-top:.45rem}
